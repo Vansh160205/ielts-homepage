@@ -1,16 +1,49 @@
-# React + Vite
+# IELTS Prep Homepage
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive landing page for a fictional IELTS Institute, built using **React**, **Vite**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Modern responsive design for desktop and mobile
+- Hero section with call-to-action
+- Features cards (Speaking Practice, Mock Tests, AI Band Score)
+- Courses section with hover effects
+- Stats section with animations
+- Student testimonials
+- Footer with contact info and social links
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Setup Instructions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/<your-username>/ielts-prep-homepage.git
+   ```
+2. Navigate to the project folder:
+   ```bash
+   cd ielts-prep-homepage
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm start
+   ```
+5. Open the link shown in your terminal (usually http://localhost:5173) in your browser.
+
+---
+
+## Design Choices
+
+Tailwind CSS: For rapid styling, responsiveness, and hover/animation effects.
+
+React components: Reusable components for Navbar, Hero, Features, Courses, Stats, Testimonials, and Footer.
+
+Responsive layout: Mobile-first design using Tailwind’s md: and lg: utilities.
+
+Interactive UI: Hover effects, gradient backgrounds, bounce animations for stats, and smooth button transitions.
